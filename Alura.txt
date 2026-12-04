@@ -111,3 +111,50 @@
         [] https://cursos.alura.com.br/app/course/angular-modularizacao-lazy-loading-interceptors
         [] https://cursos.alura.com.br/app/course/angular-componentizacao-formularios-interacao-apis
         [] https://cursos.alura.com.br/app/course/rxjs-angular-programando-forma-reativa
+2024 - Android
+    Introdutório
+        [] https://cursos.alura.com.br/app/course/android-construindo-kotlin
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-comunicacao-rest-api
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-app-android
+        [] https://cursos.alura.com.br/app/course/android-kotlin-testes-unidade-mocks
+        [] https://cursos.alura.com.br/app/course/android-kotlin-persistencia-dados-room
+        [] https://cursos.alura.com.br/app/course/android-kotlin-personalize-app
+        [] https://cursos.alura.com.br/app/course/fundamentos-android-kotlin
+        [] https://cursos.alura.com.br/app/course/firebase-android-nosql-firestore
+        [] https://cursos.alura.com.br/app/course/firebase-authentication-apps-android
+        [] https://cursos.alura.com.br/app/course/android-navigation
+        [] https://cursos.alura.com.br/app/course/android-sua-primeira-app-mobile
+        [] https://cursos.alura.com.br/app/course/android-testes-automatizados-tdd
+        [] https://cursos.alura.com.br/app/course/recyclerview-listas-flexiveis-e-performaticas
+        [] https://cursos.alura.com.br/app/course/layout-android-1
+    Intermediário
+        [] https://cursos.alura.com.br/app/course/android-gemini-trabalhando-textos-imagens-ia
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-armazenamento-arquivos-android
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-migrations-relacionamentos-tabelas-room
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-deep-links-testando-navigation
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-navigation-type-safety
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-navegando-telas-navigation
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-estados-viewmodel
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-formulario-gerenciamento-estado
+        [] https://cursos.alura.com.br/app/course/android-kotlin-comunicacao-web-api
+        [] https://cursos.alura.com.br/app/course/android-kotlin-migrations-relacionamento-room
+        [] https://cursos.alura.com.br/app/course/firebase-android-cloud-storage
+        [] https://cursos.alura.com.br/app/course/firebase-android-push-notification-cloud-messaging
+        [] https://cursos.alura.com.br/app/course/android-navigation-features
+        [] https://cursos.alura.com.br/app/course/android-room-operacoes-assincronas
+        [] https://cursos.alura.com.br/app/course/android-room
+        [] https://cursos.alura.com.br/app/course/android-refinando-o-projeto
+        [] https://cursos.alura.com.br/app/course/android-avancando-listeners-menu-ui
+        [] https://cursos.alura.com.br/app/course/android-espresso-teste-interface
+        [] https://cursos.alura.com.br/app/course/testes-android-mockito-e-integracoes
+        [] https://cursos.alura.com.br/app/course/android-boas-praticas-e-cenarios-testes
+        [] https://cursos.alura.com.br/app/course/recyclerview-listeners-animacoes
+        [] https://cursos.alura.com.br/app/course/layout-android-2
+    Avançado
+        [] https://cursos.alura.com.br/app/course/jepack-compose-baixando-compartilhando-arquivos-android
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-armazenamento-dados-internos
+        [] https://cursos.alura.com.br/app/course/jetpack-compose-lazy-layout-estados
+        [] https://cursos.alura.com.br/app/course/android-kotlin-testes-instrumentados
+        [] https://cursos.alura.com.br/app/course/android-fragments
+        [] https://cursos.alura.com.br/app/course/android-api-web
+        [] https://cursos.alura.com.br/app/course/android-espresso-testes-complexos
