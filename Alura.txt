@@ -64,3 +64,50 @@
         [] https://cursos.alura.com.br/course/microsservicos-implementando-java-spring
         [] https://cursos.alura.com.br/course/java-jpa-consultas-avancadas-performance-modelos-complexos
         [] https://cursos.alura.com.br/course/seguranca-web-em-java-parte-2
+2023 - Angular
+    Introdutório
+        [] https://cursos.alura.com.br/app/course/angular-desenvolva-aplicacoes-spa
+        [] https://cursos.alura.com.br/app/course/angular-19-construindo-projeto-angular-material
+        [] https://cursos.alura.com.br/app/course/angular-19-criando-servicos-consumindo-api-httpclient
+        [] https://cursos.alura.com.br/app/course/angular-19-aplicando-interacao-componentes-inputs-outputs
+        [] https://cursos.alura.com.br/app/course/angular-19-estruture-componentes-signals-controle-fluxo
+        [] https://cursos.alura.com.br/app/course/angular-implemente-testes-unidade-jest
+        [] https://cursos.alura.com.br/app/course/angular-escreva-testes-end-to-end-playwright
+        [] https://cursos.alura.com.br/app/course/angular-aplicacao-web-componentes-linguagem-template-cli
+        [] https://cursos.alura.com.br/app/course/angular-componentizacao-design-angular-material
+        [] https://cursos.alura.com.br/app/course/angular-aplicacao-interativa-personalizada-animacoes
+        [] https://cursos.alura.com.br/app/course/angular-ciclo-vida
+        [] https://cursos.alura.com.br/app/course/angular-formularios-orientados-templates
+        [] https://cursos.alura.com.br/app/course/angular-explorando-framework
+    Intermediário
+        [] https://cursos.alura.com.br/app/course/angular-bindings-controlflow-pipes
+        [] https://cursos.alura.com.br/app/course/angular-signals-services-router
+        [] https://cursos.alura.com.br/app/course/praticando-angular-19-acessibilidade-formularios
+        [] https://cursos.alura.com.br/app/course/angular-19-praticando-testes-unitarios-interceptors-jest
+        [] https://cursos.alura.com.br/app/course/angular-autenticacao-protecao-manipulacao-rotas
+        [] https://cursos.alura.com.br/app/course/angular-19-implementando-lazy-loading-aplicacao
+        [] https://cursos.alura.com.br/app/course/angular-supabase-refinando-aplicacao-ssr
+        [] https://cursos.alura.com.br/app/course/angular-gerenciando-estado-signals
+        [] https://cursos.alura.com.br/app/course/angular-storybook-crie-componentes-compostos-design-system
+        [] https://cursos.alura.com.br/app/course/angular-construa-design-system-nx-storybook
+        [] https://cursos.alura.com.br/app/course/angular-expandindo-funcionalidades-testes-unitarios-e2e
+        [] https://cursos.alura.com.br/app/course/angular-teste-otimize-fluxo-autenticacao-playwright
+        [] https://cursos.alura.com.br/app/course/angular-explorando-testes-unidade-integracao
+        [] https://cursos.alura.com.br/app/course/angular-comunicando-se-api-via-requisicoes-http
+        [] https://cursos.alura.com.br/app/course/acessibilidade-angular-formularios-modais-rotas
+        [] https://cursos.alura.com.br/app/course/angular-buscando-filtrando-exibindo-dados-api
+        [] https://cursos.alura.com.br/app/course/angular-tokens-jwt-autenticacao-cadastro
+        [] https://cursos.alura.com.br/app/course/angular-tecnicas-animacao-interfaces-atraentes
+        [] https://cursos.alura.com.br/app/course/angular-evoluindo-aplicacao
+        [] https://cursos.alura.com.br/app/course/angular-introducao-componentes-acessibilidade
+    Avançado
+        [] https://cursos.alura.com.br/app/course/angular-19-aprenda-criar-validar-reactive-forms
+        [] https://cursos.alura.com.br/app/course/angular-diretivas-projecao-conteudo-interacoes-dom
+        [] https://cursos.alura.com.br/app/course/angular-github-actions-ci-cd-design-system
+        [] https://cursos.alura.com.br/app/course/angular-transformando-aplicacao-web-pwa
+        [] https://cursos.alura.com.br/app/course/angular-supabase-otimize-aplicacao-ssr
+        [] https://cursos.alura.com.br/app/course/angular-evolua-documentacao-design-system-nx-storybook
+        [] https://cursos.alura.com.br/app/course/angular-evoluindo-formularios-roteamento
+        [] https://cursos.alura.com.br/app/course/angular-modularizacao-lazy-loading-interceptors
+        [] https://cursos.alura.com.br/app/course/angular-componentizacao-formularios-interacao-apis
+        [] https://cursos.alura.com.br/app/course/rxjs-angular-programando-forma-reativa
