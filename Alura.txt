@@ -234,3 +234,40 @@
         [] https://cursos.alura.com.br/app/course/flutter-bloc
         [] https://cursos.alura.com.br/app/course/testes-widgets-flutter
         [] https://cursos.alura.com.br/app/course/flutter-persistencia-interna
+2026 - IA para Desenvolvimento de Software
+    Introdutório
+        [] https://cursos.alura.com.br/app/course/dev-fullstack-tracando-proximos-passos
+        [] https://cursos.alura.com.br/app/course/dev-full-stack-futuro
+        [] https://cursos.alura.com.br/app/course/claude-code-criando-sua-primeira-aplicacao
+        [] https://cursos.alura.com.br/app/course/python-ia-aplicada
+        [] https://cursos.alura.com.br/app/course/github-copilot-android-studio-melhorando-produtividade
+        [] https://cursos.alura.com.br/app/course/chatgpt-aumente-produtividade-front-end
+        [] https://cursos.alura.com.br/app/course/ia-generativa-front-end-acessibilidade-semantica-html
+        [] https://cursos.alura.com.br/app/course/chatgpt-programacao-aumente-produtividade
+        [] https://cursos.alura.com.br/app/course/chatgpt-otimizando-qualidade-resultados
+    Intermediário
+        [] https://cursos.alura.com.br/app/course/spec-driven-development-na-pratica
+        [] https://cursos.alura.com.br/app/course/replit-criacao-de-aplicacoes-web-com-ia
+        [] https://cursos.alura.com.br/app/course/cursor-ia-para-devs
+        [] https://cursos.alura.com.br/app/course/cursor-integracao-de-agentes-de-ia-ao-fluxo-de-desenvolvimento
+        [] https://cursos.alura.com.br/app/course/lovable-criacao-de-aplicacoes-web-com-ia
+        [] https://cursos.alura.com.br/app/course/ia-mcp-servers-tools-integracao
+        [] https://cursos.alura.com.br/app/course/context-engineering-workflows
+        [] https://cursos.alura.com.br/app/course/bolt-criando-e-customizando-aplicacoes-web-com-ia
+        [] https://cursos.alura.com.br/app/course/openai-avalie-otimize-codigo-code-interpreter
+        [] https://cursos.alura.com.br/app/course/android-ia-bibliotecas-google-informacoes-codigos-qrcode
+        [] https://cursos.alura.com.br/app/course/gpt-code-interpreter-python-crie-assistentes-aumente-produtividade
+        [] https://cursos.alura.com.br/app/course/android-ia-implementando-reconhecimento-facial-ml-kit
+        [] https://cursos.alura.com.br/app/course/android-ia-identificando-imagens-machine-learning
+        [] https://cursos.alura.com.br/app/course/ia-front-end-testes-unidade-luri
+    Avançado
+        [] https://cursos.alura.com.br/app/course/engenharia-de-loops
+        [] https://cursos.alura.com.br/app/course/desenvolvimento-ia-prompts-harness-mcp
+        [] https://cursos.alura.com.br/app/course/ia-planejamento-automacoes-entrega-escala
+        [] https://cursos.alura.com.br/app/course/ia-seguranca-desenvolvimento-software
+        [] https://cursos.alura.com.br/app/course/ia-legado-escala-multiplos-servicos
+        [] https://cursos.alura.com.br/app/course/engenharia-software-ia-no-fluxo-real-de-desenvolvimento
+        [] https://cursos.alura.com.br/app/course/android-ia-criando-jogo-deteccao-poses
+        [] https://cursos.alura.com.br/app/course/android-ia-usando-camera-detectar-objetos-machine-learning
+        [] https://cursos.alura.com.br/app/course/android-ia-extraindo-entidades-gerando-respostas-inteligentes-ml-kit
+        [] https://cursos.alura.com.br/app/course/android-ia-google-ml-kit-traducao-textos
